@@ -5,21 +5,21 @@
 class Shipyard < Formula
   desc "A tool to manage Ephemeral Environments on the Shipyard platform"
   homepage "https://shipyard.build"
-  version "1.14.1"
+  version "1.14.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.1/shipyard-darwin-amd64"
-      sha256 "c58a635d25b8613e4b9c180a2cddda97f6fb0cb7ed8a4b3e9ea6d6fe2ab13f44"
+      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.2/shipyard-darwin-amd64"
+      sha256 "2ef0f1ae6e0afaf9afe48d49002cb49c0a782ee494dce254c22d63a9f1fd24dc"
 
       define_method(:install) do
         bin.install "shipyard-darwin-amd64" => "shipyard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.1/shipyard-darwin-arm64"
-      sha256 "1346a5e29b0b888b660085e9f3803ee7723e03ed33b5490387ef00a752f23f8f"
+      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.2/shipyard-darwin-arm64"
+      sha256 "17f765844d3b7d40f1f9c72ce828eafa0e50d4b415ed17cd4471cc361e05e37b"
 
       define_method(:install) do
         bin.install "shipyard-darwin-arm64" => "shipyard"
@@ -29,15 +29,15 @@ class Shipyard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.1/shipyard-linux-amd64"
-      sha256 "c3fc2fa5fed9fe58e793b913e8dea473cf818457a1a78d741aa1f71d1027369c"
+      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.2/shipyard-linux-amd64"
+      sha256 "2b4728908f5b6566509f501ccc1378860d87c061a03f7f81cd5d5a9ae4047a38"
       define_method(:install) do
         bin.install "shipyard-linux-amd64" => "shipyard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.1/shipyard-linux-arm64"
-      sha256 "6e0ebf6399cb624aef452ecc62cf4f08a22fd9c9ecb275646898fd431877a7a7"
+      url "https://github.com/shipyard/shipyard-cli/releases/download/v1.14.2/shipyard-linux-arm64"
+      sha256 "4eccb588fc4a6abdffa1e9969ea1175b4336d8ae5d797f313520b51d05ad070d"
       define_method(:install) do
         bin.install "shipyard-linux-arm64" => "shipyard"
       end
